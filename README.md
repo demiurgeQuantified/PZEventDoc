@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This repository has been migrated to Codeberg and will no longer be updated here.
+> You can find the Codeberg repository here: https://codeberg.org/albion/pz-event-doc
+
 # pz-event-doc
 pz-event-doc is a tool for generating documentation for Project Zomboid events and hooks from JSON data to allow for type
 checking and written documentation with unified information. It is primarily used to generate [Umbrella](https://github.com/asledgehammer/Umbrella), but can be used to document custom events too.
