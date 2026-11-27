@@ -1,0 +1,25 @@
+[build-system]
+requires = ["flit_core >=4.2.0,<5"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "pz-event-doc"
+version = "0.1.0"
+description = "Generates documentation for Project Zomboid events and hooks"
+requires-python = ">=3.14"
+dependencies = [
+    "luaparser~=3.3.0",
+    "kirjava-jvm~=0.1.8",
+    "PyYaml[yaml]~=6.0.3",
+    "yamlcore~=0.0.4"
+]
+authors = [
+    {name="albion"}
+]
+license="GPL-3.0-only"
+
+[project.scripts]
+pz-event-doc = "albion.eventdoc.main:main"
+
+[tool.flit.module]
+name = "albion.eventdoc"
